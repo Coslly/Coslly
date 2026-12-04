@@ -17,4 +17,3 @@ I love building cool things and sharing my tech journey.
 
 ## 💬 Connect & Get in Touch
 - ❓ **Have a question or want to chat?** Feel free to open an issue on my [Q&A Issue Page](https://github.com/Coslly/Coslly/issues).
-- 💬 **Join the Community:** Drop by [Coslly's Discord Server](https://discord.gg/CVfUU5aZBy) to hang out!
